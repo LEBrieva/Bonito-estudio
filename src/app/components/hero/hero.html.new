@@ -1,0 +1,14 @@
+<section id="home" class="hero">
+  <div class="hero-background"></div>
+  <div class="hero-content">
+    <div class="container">
+      <h1 class="hero-title">{{t.welcomeTitle}}</h1>
+      <p class="hero-subtitle">{{t.welcomeSubtitle}}</p>
+      <a href="#attractions" class="btn hero-btn">{{t.exploreButton}}</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>{{t.scrollDiscover}}</span>
+    <div class="scroll-arrow">⬇</div>
+  </div>
+</section>

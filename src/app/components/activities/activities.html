@@ -1,0 +1,32 @@
+<section id="activities" class="section-padding" style="background: var(--background-light)">
+  <div class="container">
+    <h2 class="section-title">{{ translations.activitiesTitle }}</h2>
+    <div class="activities-container">
+      <div
+        class="activity-item"
+        *ngFor="let activity of activities; let i = index"
+        [class.reverse]="i % 2 === 1"
+      >
+        <div class="activity-content">
+          <div class="activity-icon">{{ activity.icon }}</div>
+          <h3>{{ activity.name }}</h3>
+          <p>{{ activity.description }}</p>
+          <div class="activity-details">
+            <div class="detail">
+              <strong>{{ translations.duration }}:</strong> {{ activity.duration }}
+            </div>
+            <div class="detail">
+              <strong>{{ translations.difficulty }}:</strong> {{ activity.difficulty }}
+            </div>
+            <div class="detail">
+              <strong>{{ translations.bestTime }}:</strong> {{ activity.bestTime }}
+            </div>
+          </div>
+        </div>
+        <div class="activity-visual">
+          <div class="visual-placeholder">{{ activity.visualIcon }}</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

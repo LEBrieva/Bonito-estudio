@@ -1,0 +1,250 @@
+import { Injectable, signal } from '@angular/core';
+
+export interface Translations {
+  // Header
+  inicio: string;
+  atracciones: string;
+  actividades: string;
+  informacion: string;
+  
+  // Hero
+  welcomeTitle: string;
+  welcomeSubtitle: string;
+  exploreButton: string;
+  scrollDiscover: string;
+  
+  // Attractions
+  attractionsTitle: string;
+  
+  // Activities  
+  activitiesTitle: string;
+  duration: string;
+  difficulty: string;
+  bestTime: string;
+  easy: string;
+  intermediate: string;
+  advanced: string;
+  yearRound: string;
+  
+  // Info
+  infoTitle: string;
+  howToGet: string;
+  location: string;
+  distance: string;
+  airport: string;
+  transport: string;
+  bestSeason: string;
+  drySeason: string;
+  rainySeason: string;
+  temperature: string;
+  recommendation: string;
+  estimatedCosts: string;
+  accommodation: string;
+  tours: string;
+  food: string;
+  total: string;
+  importantTips: string;
+  reservations: string;
+  voucher: string;
+  sunscreen: string;
+  documents: string;
+  whatToBring: string;
+  clothes: string;
+  shoes: string;
+  protection: string;
+  equipment: string;
+  sustainability: string;
+  visitorLimit: string;
+  preservation: string;
+  trash: string;
+  respect: string;
+  readyForAdventure: string;
+  readyDescription: string;
+  accreditedAgencies: string;
+  accommodations: string;
+  
+  // Footer
+  footerDescription: string;
+  followUs: string;
+  usefulLinks: string;
+  contact: string;
+  certifications: string;
+  sustainableDestination: string;
+  greenCertification: string;
+  responsibleTourism: string;
+  footerRights: string;
+  footerDeveloped: string;
+}
+
+@Injectable({
+  providedIn: 'root'
+})
+export class LanguageService {
+  currentLanguage = signal<'es' | 'pr'>('pr');
+
+  private translations: Record<'es' | 'pr', Translations> = {
+    es: {
+      // Header
+      inicio: 'Inicio',
+      atracciones: 'Atracciones',
+      actividades: 'Actividades', 
+      informacion: 'Información',
+      
+      // Hero
+      welcomeTitle: 'Bienvenido a Bonito',
+      welcomeSubtitle: 'Descubre el paraíso natural de Mato Grosso do Sul - aguas cristalinas, naturaleza preservada y aventuras inolvidables te esperan!',
+      exploreButton: 'Explorar Atracciones',
+      scrollDiscover: 'Desplázate para descubrir',
+      
+      // Attractions
+      attractionsTitle: 'Principales Atracciones',
+      
+      // Activities
+      activitiesTitle: 'Actividades Imperdibles',
+      duration: 'Duración',
+      difficulty: 'Dificultad',
+      bestTime: 'Mejor época',
+      easy: 'Fácil',
+      intermediate: 'Intermedio',
+      advanced: 'Avanzado',
+      yearRound: 'Todo el año',
+      
+      // Info
+      infoTitle: 'Información Práctica',
+      howToGet: 'Cómo Llegar',
+      location: 'Ubicación',
+      distance: 'Distancia desde Campo Grande',
+      airport: 'Aeropuerto más cercano',
+      transport: 'Transporte',
+      bestSeason: 'Mejor Época',
+      drySeason: 'Seca (May-Sep)',
+      rainySeason: 'Lluvia (Oct-Abr)',
+      temperature: 'Temperatura',
+      recommendation: 'Recomendación',
+      estimatedCosts: 'Costos Estimados',
+      accommodation: 'Hospedaje',
+      tours: 'Paseos',
+      food: 'Alimentación',
+      total: 'Total (3 días)',
+      importantTips: 'Consejos Importantes',
+      reservations: 'Reservas',
+      voucher: 'Voucher',
+      sunscreen: 'Protector solar',
+      documents: 'Documentos',
+      whatToBring: 'Qué Llevar',
+      clothes: 'Ropa',
+      shoes: 'Calzado',
+      protection: 'Protección',
+      equipment: 'Equipamiento',
+      sustainability: 'Sustentabilidad',
+      visitorLimit: 'Límite de visitantes',
+      preservation: 'Preservación',
+      trash: 'Basura',
+      respect: 'Respeto',
+      readyForAdventure: '¿Listo para tu aventura?',
+      readyDescription: '¡Contacta con las agencias locales para planificar tu viaje perfecto!',
+      accreditedAgencies: 'Agencias Acreditadas',
+      accommodations: 'Hospedajes',
+      
+      // Footer
+      footerDescription: 'Descubre la magia del ecoturismo en el corazón de Brasil. Bonito ofrece experiencias únicas en uno de los destinos más preservados del mundo.',
+      followUs: 'Síguenos',
+      usefulLinks: 'Enlaces Útiles',
+      contact: 'Contacto',
+      certifications: 'Certificaciones',
+      sustainableDestination: 'Destino Sustentable',
+      greenCertification: 'Certificación Verde',
+      responsibleTourism: 'Turismo Responsable',
+      footerRights: '© 2024 Bonito Brasil - Todos los derechos reservados.',
+      footerDeveloped: 'Desarrollado para preservar y promover el ecoturismo sustentable.'
+    },
+    pr: {
+      // Header
+      inicio: 'Início',
+      atracciones: 'Atrações',
+      actividades: 'Atividades',
+      informacion: 'Informações',
+      
+      // Hero
+      welcomeTitle: 'Bem-vindo a Bonito',
+      welcomeSubtitle: 'Descubra o paraíso natural do Mato Grosso do Sul - águas cristalinas, natureza preservada e aventuras inesquecíveis te esperam!',
+      exploreButton: 'Explorar Atrações',
+      scrollDiscover: 'Role para descobrir',
+      
+      // Attractions
+      attractionsTitle: 'Principais Atrações',
+      
+      // Activities
+      activitiesTitle: 'Atividades Imperdíveis',
+      duration: 'Duração',
+      difficulty: 'Dificuldade',
+      bestTime: 'Melhor época',
+      easy: 'Fácil',
+      intermediate: 'Intermediário',
+      advanced: 'Avançado',
+      yearRound: 'Ano todo',
+      
+      // Info
+      infoTitle: 'Informações Práticas',
+      howToGet: 'Como Chegar',
+      location: 'Localização',
+      distance: 'Distância de Campo Grande',
+      airport: 'Aeroporto mais próximo',
+      transport: 'Transporte',
+      bestSeason: 'Melhor Época',
+      drySeason: 'Seca (Mai-Set)',
+      rainySeason: 'Chuva (Out-Abr)',
+      temperature: 'Temperatura',
+      recommendation: 'Recomendação',
+      estimatedCosts: 'Custos Estimados',
+      accommodation: 'Hospedagem',
+      tours: 'Passeios',
+      food: 'Alimentação',
+      total: 'Total (3 dias)',
+      importantTips: 'Dicas Importantes',
+      reservations: 'Reservas',
+      voucher: 'Voucher',
+      sunscreen: 'Protetor solar',
+      documents: 'Documentos',
+      whatToBring: 'O que Levar',
+      clothes: 'Roupas',
+      shoes: 'Calçados',
+      protection: 'Proteção',
+      equipment: 'Equipamentos',
+      sustainability: 'Sustentabilidade',
+      visitorLimit: 'Limite de visitantes',
+      preservation: 'Preservação',
+      trash: 'Lixo',
+      respect: 'Respeito',
+      readyForAdventure: 'Pronto para sua aventura?',
+      readyDescription: 'Entre em contato com as agências locais para planejar sua viagem perfeita!',
+      accreditedAgencies: 'Agências Credenciadas',
+      accommodations: 'Hospedagens',
+      
+      // Footer
+      footerDescription: 'Descubra a magia do ecoturismo no coração do Brasil. Bonito oferece experiências únicas em um dos destinos mais preservados do mundo.',
+      followUs: 'Siga-nos',
+      usefulLinks: 'Links Úteis',
+      contact: 'Contato',
+      certifications: 'Certificações',
+      sustainableDestination: 'Destino Sustentável',
+      greenCertification: 'Certificação Verde',
+      responsibleTourism: 'Turismo Responsável',
+      footerRights: '© 2024 Bonito Brasil - Todos os direitos reservados.',
+      footerDeveloped: 'Desenvolvido para preservar e promover o ecoturismo sustentável.'
+    }
+  };
+
+  getTranslations() {
+    return this.translations[this.currentLanguage()];
+  }
+
+  setLanguage(language: 'es' | 'pr') {
+    this.currentLanguage.set(language);
+  }
+
+  toggleLanguage() {
+    const newLang = this.currentLanguage() === 'es' ? 'pr' : 'es';
+    this.setLanguage(newLang);
+  }
+}

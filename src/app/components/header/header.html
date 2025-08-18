@@ -1,0 +1,34 @@
+<header class="header">
+  <div class="container">
+    <nav class="navbar">
+      <div class="logo">
+        <h1>🌿 Bonito Brasil</h1>
+      </div>
+      <ul class="nav-menu">
+        <li>
+          <a href="#home" class="nav-link">{{ t.inicio }}</a>
+        </li>
+        <li>
+          <a href="#attractions" class="nav-link">{{ t.atracciones }}</a>
+        </li>
+        <li>
+          <a href="#activities" class="nav-link">{{ t.actividades }}</a>
+        </li>
+        <li>
+          <a href="#info" class="nav-link">{{ t.informacion }}</a>
+        </li>
+      </ul>
+      <div class="header-controls">
+        <div class="language-toggle" (click)="toggleLanguage()">
+          <div class="toggle-option es-option" [class.active]="currentLanguage === 'es'">ES</div>
+          <div class="toggle-option pr-option" [class.active]="currentLanguage === 'pr'">PR</div>
+        </div>
+        <button class="hamburger" (click)="toggleMenu()">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </div>
+</header>

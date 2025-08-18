@@ -1,0 +1,57 @@
+import { Component, inject } from '@angular/core';
+import { CommonModule } from '@angular/common';
+import { LanguageService } from '../../services/language';
+
+@Component({
+  selector: 'app-attractions',
+  standalone: true,
+  imports: [CommonModule],
+  templateUrl: './attractions.html',
+  styleUrl: './attractions.scss'
+})
+export class AttractionsComponent {
+  languageService = inject(LanguageService);
+
+  get t() {
+    return this.languageService.getTranslations();
+  }
+
+  attractions = [
+    {
+      name: 'Gruta do Lago Azul',
+      icon: '🏞️',
+      description: 'Uma das mais belas cavernas inundadas do mundo, com águas azul-turquesa cristalinas e formações rochosas espetaculares.',
+      features: ['Mergulho contemplativo', 'Formações geológicas', 'Águas cristalinas']
+    },
+    {
+      name: 'Aquário Natural',
+      icon: '🐠',
+      description: 'Rio de águas transparentes onde você pode fazer snorkeling entre peixes coloridos em seu habitat natural.',
+      features: ['Snorkeling', 'Peixes nativos', 'Visibilidade incrível']
+    },
+    {
+      name: 'Abismo Anhumas',
+      icon: '⛰️',
+      description: 'Caverna com lago subterrâneo acessível por rapel, oferecendo uma experiência única de aventura e contemplação.',
+      features: ['Rapel 72m', 'Mergulho em caverna', 'Aventura extrema']
+    },
+    {
+      name: 'Nascente do Rio Sucuri',
+      icon: '🌊',
+      description: 'Flutuação em águas cristalinas cercada por mata ciliar preservada, com visibilidade de até 50 metros.',
+      features: ['Flutuação', 'Mata preservada', 'Águas termais']
+    },
+    {
+      name: 'Buraco das Araras',
+      icon: '🦜',
+      description: 'Dolina gigante que abriga centenas de araras vermelhas, proporcionando um espetáculo natural único.',
+      features: ['Observação de aves', 'Trilha ecológica', 'Nascente do sol']
+    },
+    {
+      name: 'Balneário Municipal',
+      icon: '🏊',
+      description: 'Área de lazer com águas termais cristalinas, perfeita para relaxamento e diversão em família.',
+      features: ['Águas termais', 'Área familiar', 'Infraestrutura completa']
+    }
+  ];
+}
