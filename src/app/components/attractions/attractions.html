@@ -4,7 +4,15 @@
     <div class="attractions-grid">
       <div class="attraction-card card" *ngFor="let attraction of attractions">
         <div class="attraction-image">
-          <div class="image-placeholder">{{ attraction.icon }}</div>
+          <img
+            [src]="attraction.image"
+            [alt]="attraction.imageAlt"
+            class="attraction-img"
+            loading="lazy"
+          />
+          <div class="image-overlay">
+            <div class="attraction-icon">{{ attraction.icon }}</div>
+          </div>
         </div>
         <div class="attraction-content">
           <h3>{{ attraction.name }}</h3>
